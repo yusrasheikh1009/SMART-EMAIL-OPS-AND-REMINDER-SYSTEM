@@ -1,0 +1,14 @@
+id,subject,body
+1,"Reminder: {{name}}, Action Required","Hi {{name}},
+
+This is a reminder regarding your pending task.
+Please complete it before deadline.
+
+Regards,
+Team"
+2,Meeting Alert for {{name}},"Hello {{name}},
+
+Your meeting is scheduled soon.
+Be prepared.
+
+Thanks"
